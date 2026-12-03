@@ -12,7 +12,7 @@ The starter code handles schedule parsing and an in-memory database. You only ne
 
 | File | Purpose |
 |------|---------|
-| `scheduler.h` / `scheduler.c` | **Your work goes here.** Declares and (will) implement the three functions below. |
+| `scheduler.h` / `scheduler.c` | **Your work goes here.**
 | `transaction.h` / `transaction.c` | `Operation` and `Schedule` types, schedule file parsing, printing, and conflict detection. |
 | `database.h` / `database.c` | A simple in-memory database that executes operations and records the order they ran in. |
 
