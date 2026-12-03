@@ -106,3 +106,22 @@ Same idea as Task 2, but under *strict* 2PL. Think about what extra guarantee st
 | `db_print_state(db)` | Prints the value of every item that was read or written, e.g. `A=5 B=7`. |
 
 The database does **no** concurrency control of its own. It simply does what it is told, in the order it is told. Deciding what is allowed to run, and when, is your job.
+
+## Simulation Rules
+
+The tests compare your `db->history` exactly, so your 2PL simulations must follow these rules:
+
+- **Locks.** A read needs a shared (S) lock and a write needs an exclusive (X) lock. S is compatible only with S. A transaction holding X on an item may also read it. A transaction may **upgrade** S to X only if it is the sole S holder. Commits need no lock.
+- **Issuing.** Walk the schedule in order. If the operation's transaction already has operations waiting, append it to that transaction's FIFO wait queue. Otherwise try to run it now. If its lock can't be granted, the transaction blocks and the operation goes into its queue.
+- **Retrying.** After each operation in the schedule has been issued, scan the blocked transactions in ascending transaction id. Each one runs as many of its queued operations, in order, as it can. Whenever a transaction makes progress, restart the scan from the lowest id. Stop when a full pass makes no progress.
+- **2PL lock release.** A transaction reaches its *lock point* once it holds every lock that its remaining operations need. From then on, right after each of its operations runs, it releases the lock on every item it has no remaining operations on. A commit releases everything the transaction still holds.
+- **Strict 2PL lock release.** A transaction releases all its locks only when it commits.
+- **Deadlock.** If any operations are still waiting after the whole schedule has been issued and retried, return `DEADLOCK`. The contents of `db->history` are not checked for deadlocked schedules.
+
+## Running the Tests
+
+```
+python3 tests/grade.py
+```
+
+This compiles `tests/driver.c` with your `scheduler.c`, runs every schedule in `tests/cases/`, and compares the output with `tests/sols/`. For each case the driver prints whether the schedule is conflict serializable, then the 2PL result and history, then the strict 2PL result and history.
