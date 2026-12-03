@@ -1,0 +1,3 @@
+serializable: no
+2pl: DEADLOCK
+strict: DEADLOCK

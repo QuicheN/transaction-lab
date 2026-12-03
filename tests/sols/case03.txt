@@ -1,0 +1,5 @@
+serializable: yes
+2pl: VALID
+R1(A), R2(A), R3(B), R1(B), R2(B), R3(A), C1, C2, C3
+strict: VALID
+R1(A), R2(A), R3(B), R1(B), R2(B), R3(A), C1, C2, C3

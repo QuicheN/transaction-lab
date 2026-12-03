@@ -1,0 +1,5 @@
+T1 R A
+T2 W A 5
+T1 R B
+T1 C
+T2 C

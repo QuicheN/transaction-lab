@@ -1,0 +1,17 @@
+T2 R A
+T4 R A
+T6 W B 6
+T2 R B
+T8 R C
+T4 W C 4
+T6 R D
+T8 W D 8
+T2 W E 2
+T4 R E
+T6 W A 6
+T8 R F
+T2 C
+T4 W F 4
+T4 C
+T6 C
+T8 C

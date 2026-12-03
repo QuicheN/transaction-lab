@@ -1,0 +1,20 @@
+T1 R A
+T2 R B
+T3 R C
+T4 W D 4
+T5 R E
+T1 W F 1
+T2 R A
+T3 W B 3
+T4 R C
+T5 W A 5
+T1 R G
+T2 W G 2
+T3 R D
+T4 W E 4
+T5 R F
+T1 C
+T2 C
+T3 C
+T4 C
+T5 C

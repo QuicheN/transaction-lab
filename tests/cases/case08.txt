@@ -1,0 +1,8 @@
+T3 W A 3
+T9 R A
+T9 W B 9
+T14 R B
+T14 W C 14
+T3 C
+T9 C
+T14 C

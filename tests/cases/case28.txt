@@ -1,0 +1,10 @@
+T15 R A
+T7 W A 7
+T15 W B 15
+T1 R B
+T7 R C
+T15 R C
+T1 W D 1
+T7 C
+T15 C
+T1 C

@@ -1,0 +1,26 @@
+# A longer schedule with comments and blank lines.
+# Every transaction commits.
+
+T1 W A 1
+T2 R B
+T3 R C
+
+# T4 waits on A in strict mode
+T4 R A
+T1 R B
+T2 W C 2
+T5 W E 5
+T6 R E
+
+T3 R D
+T1 W Z 26
+T4 W F 4
+T2 R Z
+T5 R F
+T6 W G 6
+T1 C
+T3 C
+T2 C
+T4 C
+T5 C
+T6 C

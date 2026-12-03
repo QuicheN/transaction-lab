@@ -1,0 +1,9 @@
+T1 R A
+T2 R A
+T3 R B
+T1 R B
+T2 R B
+T3 R A
+T1 C
+T2 C
+T3 C

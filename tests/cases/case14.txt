@@ -1,0 +1,10 @@
+T1 W A 1
+T1 W B 1
+T1 W C 1
+T2 R A
+T3 R B
+T4 R C
+T1 C
+T2 C
+T3 C
+T4 C
