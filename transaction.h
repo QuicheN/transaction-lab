@@ -1,3 +1,7 @@
+#ifndef TRANSACTION_H
+#define TRANSACTION_H
+
+
 #include <stdbool.h>
 #include <stdio.h>
 
@@ -26,3 +30,5 @@ void op_format(const Operation *op);
 void print_schedule(const Schedule *s);
 int item_index(char item);
 bool ops_conflict(const Operation *a, const Operation *b);
+
+#endif
