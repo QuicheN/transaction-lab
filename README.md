@@ -1,4 +1,4 @@
-# Transaction Lab: Serializability and Concurrency Control
+# Transaction Lab: Serializability and Concurrency
 
 In this assignment you will implement three pieces of a tiny transaction scheduler:
 
